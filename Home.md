@@ -4,7 +4,9 @@
 
 #### FE & BE 🖥
 - **J079 박수연** [@Park-SooYeon](https://github.com/Park-SooYeon)
+- **J102 신동훈** [@dh00n](https://github.com/dh00n)
 - **J132 이건홍** [@youngxpepp](https://github.com/youngxpepp)
+
 
 #### iOS 📱
 - **S023 서명렬** [@fElix-MR](https://github.com/fElix-MR)
