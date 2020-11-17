@@ -16,9 +16,17 @@
 ---------------------------------------
 ## 📚 학습 정리 
 - [📱 iOS]()
-- [🕸 web]()
+- [🕸 WEB]()
 ---------------------------------------
 ## 📜 개발 문서 
 - [API 문서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/API-%EB%AC%B8%EC%84%9C)
 - [ER Diagram](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/ER-Diagram)
 ---------------------------------------
+
+## 🏃‍♂️ 스프린트 회의 / 회고
+- [회의](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [회고]()
+---------------------------------------
+
+## 🏉 데일리 스크럼
+- [스크럼](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
