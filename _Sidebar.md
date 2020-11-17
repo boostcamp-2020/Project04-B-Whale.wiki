@@ -22,7 +22,7 @@
   - [web🕸]()
 ---------------------------------------
 - ### 개발 문서 📜
-  - [API 문서]()
+  - [API 문서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/API-%EB%AC%B8%EC%84%9C)
   - [ER Diagram](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/ER-Diagram)
 ---------------------------------------
 - ### API 명세서
