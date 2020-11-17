@@ -6,3 +6,69 @@
         "Accept": "application/json"
     }
 ```
+
+## 댓글 추가
+* 상태 코드
+    | status code | 설명 |
+    | -------- | -------- |
+    | 201     | 요청 성공  |
+    | 401     | 권한 에러  |
+    | 404     | 카드 존재 X |
+    | 500     | 서버 에러  |
+* url
+    ```=http
+    POST /api/comment
+    ```
+* request 
+    ```=json 
+    {
+        "cardId": Number, (required)
+        "content": String (required)
+    }
+    ``` 
+* response
+    ```=json
+    ```
+
+## 댓글 수정
+* 상태 코드
+    | status code | 설명 |
+    | -------- | -------- |
+    | 204     | 요청 성공  |
+    | 401     | 권한 에러  |
+    | 404     | 카드 존재 X |
+    | 500     | 서버 에러  |
+* url
+    ```=http
+    PATCH /api/comment/{commentId}
+    ```
+* request 
+    ```=json 
+    {
+        "content": String (required)
+    }
+    ``` 
+* response
+    ```=json
+    none
+    ```
+## 댓글 삭제
+* 상태 코드
+    | status code | 설명 |
+    | -------- | -------- |
+    | 204     | 요청 성공  |
+    | 401     | 권한 에러  |
+    | 404     | 카드 존재 X |
+    | 500     | 서버 에러  |
+* url
+    ```=http
+    DELETE /api/comment/{commentId}
+    ```
+* request 
+    ```=json 
+    none
+    ``` 
+* response
+    ```=json
+    none
+    ```
