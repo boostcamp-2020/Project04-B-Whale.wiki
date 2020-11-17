@@ -24,3 +24,11 @@
 - ### 개발 문서 📜
   - [API 문서]()
   - [ER Diagram](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/ER-Diagram)
+---------------------------------------
+- ### API 명세서
+  - [user]()
+  - [board]()
+  - [list]()
+  - [card]()
+  - [comment]()
+  - [activity]()
