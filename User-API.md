@@ -19,9 +19,7 @@
     ```
 * request
     ```=json
-    {
-        필요없지 않나요?
-    }
+    none
     ``` 
 * response
     - redirect to apple or naver
