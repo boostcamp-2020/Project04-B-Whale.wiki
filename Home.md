@@ -1,16 +1,19 @@
-## 웨일 지능형 할 일 관리 서비스 🗄️ 
+## 웨일 지능형 할 일 관리 서비스 🐋
 
-### Member 👨‍👩‍👦‍👦
+### 👨‍👩‍👦‍👦 Members
 
-#### FE & BE 🖥
-- **J079 박수연** [@Park-SooYeon](https://github.com/Park-SooYeon)
-- **J102 신동훈** [@dh00n](https://github.com/dh00n)
-- **J132 이건홍** [@youngxpepp](https://github.com/youngxpepp)
+#### 🖥 FE & BE 
 
+|👩🏻‍💻 박수연 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|🧑🏻‍💻 신동훈 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|🧑🏻‍💻 이건홍 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|
+|-|-|-|
+|[@Park-SooYeon](https://github.com/Park-SooYeon)|[@dh00n](https://github.com/dh00n)|[@youngxpepp](https://github.com/youngxpepp)|
 
-#### iOS 📱
-- **S023 서명렬** [@fElix-MR](https://github.com/fElix-MR)
-- **S029 심영민** [@tksrl0379](https://github.com/tksrl0379)
+#### 📱 iOS 
+
+|🧑🏻‍💻 서명렬 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/>|🧑🏻‍💻 심영민 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/>|
+|-|-|
+|[@fElix-MR](https://github.com/fElix-MR)|[@tksrl0379](https://github.com/tksrl0379)| 
+
 
 
 ## Plans 🎯
@@ -50,11 +53,11 @@
 
 | 주차 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 | -------- | --- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | --- |
-| `1주차` | 15  | 16 | [17](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%F0%9F%8F%89#20201117)| [18]() | [19]() | [20]() | 21  | 
-| `2주차` | 22 | [23]() | [24]() | [25]() | [26]() | [27]() | 28 | 
-| `3주차` | 29 | [30]() | [1]() | [2]() | [3]() | [4]() | 5  | 
-| `4주차` | 6 | [7]() | [8]() | [9]() | [10]() | [11]() | 12  | 
-| `5주차` | 13 | [14]() | [15]() | [16]() | [17]() | [18]() | 19  | 
+| `1주차` | 15  | 16 | [17](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%F0%9F%8F%89#20201117)| 18 | 19 | 20 | 21  | 
+| `2주차` | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 
+| `3주차` | 29 | 30 | 1 | 2 | 3 | 4 | 5  | 
+| `4주차` | 6 | 7 | 8 | 9 | 10 | 11 | 12  | 
+| `5주차` | 13 | 14 | 15 | 16 | 17 | 18 | 19  | 
 
 
 ## 피어세션 📋
