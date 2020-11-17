@@ -12,8 +12,6 @@
 ---------------------------------------
 ## 👩‍🎨 스타일 가이드 
 - [데일리 스크럼 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
-- [이슈 템플릿]()
-- [풀리퀘스트 템플릿]()
 - [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
 ---------------------------------------
 ## 📚 학습 정리 
