@@ -15,7 +15,7 @@
 
 ## Plans 🎯
 - [기능명세서]()
-- [제품백로그]()
+- [백로그](https://docs.google.com/spreadsheets/d/1m-I3g6Mnoml5i5LcE0bjcInqu1b00cVdFzwq4bs9oKg/edit#gid=83264373)
 
 ## Rules 🤝
 - [그라운드 룰](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
