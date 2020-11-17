@@ -20,16 +20,16 @@
 - [기능명세서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [백로그](https://docs.google.com/spreadsheets/d/1m-I3g6Mnoml5i5LcE0bjcInqu1b00cVdFzwq4bs9oKg/edit#gid=83264373)
 
-## Rules 🤝
+## 🤝 규칙 
 - [그라운드 룰](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-## Style Guides 👩‍🎨
+## 👩‍🎨 스타일 가이드 
 
-- [스크럼 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [데일리 스크럼 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [이슈 템플릿]()
 - [풀리퀘스트 템플릿]()
-- [스프린트 회의 로그 템플릿]()
-- [데일리 스크럼 및 wrap-up 템플릿]()
+- [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
+
 
 ## 🏃‍♂️ 스프린트 회의 / 회고
 * 회의는 매 주차 Day1
@@ -57,7 +57,11 @@
 | `5주차` | 13 | 14 | 15 | 16 | 17 | 18 | 19  | 
 
 
-## 피어세션 📋
-| date   |  log |
+## 📋 피어세션 
+| 주차   |  log |
 |:----------:|:------:|
-| 2020/10/30 | 📃[  1주차]() |
+| `1주차` | 📃 피어세션 |
+| `2주차` | 📃 피어세션 |
+| `3주차` | 📃 피어세션 |
+| `4주차` | 📃 피어세션 |
+| `5주차` | 📃 피어세션 |
