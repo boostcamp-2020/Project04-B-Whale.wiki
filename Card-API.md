@@ -69,7 +69,7 @@
         "listId": Number, (required)
         "title": String, (required)
         "dueDate": String, (required)
-        "description": String (optional)
+        "content": String (optional)
     }
     ``` 
 * response
