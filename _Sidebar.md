@@ -15,7 +15,7 @@
 - [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF)
 ---------------------------------------
 ## 📚 학습 정리 
-- [📱 iOS]()
+- [📱 iOS](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%93%B1iOS-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [🕸 WEB]()
 ---------------------------------------
 ## 📜 개발 문서 
