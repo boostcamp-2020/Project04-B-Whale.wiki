@@ -1,7 +1,7 @@
 - ## [Home](https://github.com/boostcamp-2020/Project04-B-Whale)
 - ### Plans 🎯 
   - [기능명세서]()
-  - [제품백로그]()
+  - [백로그](https://docs.google.com/spreadsheets/d/1m-I3g6Mnoml5i5LcE0bjcInqu1b00cVdFzwq4bs9oKg/edit#gid=83264373)
 ---------------------------------------
 
 - ### Rules 🤝 
