@@ -1,6 +1,6 @@
-## 웨일 지능형 할 일 관리 서비스 🐋
+# 🐋 웨일 지능형 할 일 관리 서비스 
 
-### 👨‍👩‍👦‍👦 Members
+## 👨‍👩‍👦‍👦 팀원
 
 #### 🖥 FE & BE 
 
@@ -16,7 +16,7 @@
 
 
 
-## Plans 🎯
+## 🎯 계획 
 - [기능명세서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [백로그](https://docs.google.com/spreadsheets/d/1m-I3g6Mnoml5i5LcE0bjcInqu1b00cVdFzwq4bs9oKg/edit#gid=83264373)
 
