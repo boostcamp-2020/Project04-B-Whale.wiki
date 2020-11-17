@@ -30,3 +30,5 @@
 
 ## 🏉 데일리 스크럼
 - [스크럼](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+---------------------------------------
