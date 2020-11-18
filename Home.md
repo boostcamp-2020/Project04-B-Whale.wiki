@@ -7,6 +7,7 @@
 |👩🏻‍💻 박수연 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|🧑🏻‍💻 신동훈 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|🧑🏻‍💻 이건홍 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|
 |-|-|-|
 |[@Park-SooYeon](https://github.com/Park-SooYeon)|[@dh00n](https://github.com/dh00n)|[@youngxpepp](https://github.com/youngxpepp)|
+|BE|BE|BE|
 
 #### 📱 iOS 
 
