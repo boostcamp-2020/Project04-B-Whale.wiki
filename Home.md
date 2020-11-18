@@ -15,6 +15,13 @@
 |[@fElix-MR](https://github.com/fElix-MR)|[@tksrl0379](https://github.com/tksrl0379)| 
 
 
+## 🏆 목표
+- 공통 목표
+  - 개인 / 다사용자에게 실시간으로 TODO 데이터를 제공하는 서비스 만들기
+- WEB 목표
+  - ㅁ
+- iOS 목표
+  - 테스트가 가능한 구조 만들기
 
 ## 🎯 계획 
 - [기능명세서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
@@ -36,7 +43,7 @@
 
 | 주차   |     🏃🏻‍♂️ 회의      |  ⌛️ 회고 |
 |----------|:-------------:|:------:|
-| `1주차` | 🏃🏻‍♂️ [회의](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)  | ⌛️ 회고  |
+| `1주차` | 🏃🏻‍♂️ [회의](2020/11/16)  | ⌛️ 회고  |
 | `2주차` |    |   | 
 | `3주차` |    |   | 
 | `4주차` |   |   | 
