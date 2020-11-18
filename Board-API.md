@@ -182,7 +182,8 @@
         "invitedUsers": [
             {
                 "id": Number,
-                "userName": String
+                "userName": String,
+                "profileImageUrl": String
             },
         ],
         "lists": [
