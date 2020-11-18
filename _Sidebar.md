@@ -1,4 +1,4 @@
-- ## [Home](https://github.com/boostcamp-2020/Project04-B-Whale)
+- ## Home
 
 ## 🎯 계획 
 - [기능명세서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
