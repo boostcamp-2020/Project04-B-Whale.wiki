@@ -35,5 +35,5 @@
 ---------------------------------------
 
 ## 📜 토론거리
-- [📱 iOS](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%ED%86%A0%EB%A1%A0%EA%B1%B0%EB%A6%AC)
+- [📱 iOS](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%93%B1iOS-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 - [🕸 WEB]()
