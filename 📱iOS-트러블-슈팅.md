@@ -1,7 +1,7 @@
-### iOS 학습 정리
+### iOS 트러블 슈팅
 
 - 테스트 가능한 구조 만들기
-    - MVVM 디자인 패턴 사용
+    - MVVM-C 아키텍처 패턴 사용
     - 이슈당 한 개 이상의 테스트 케이스 작성
     - 화면 전환 시 ViewController 에 생성자로 의존성 주입
 
@@ -12,3 +12,5 @@
 
 - 디렉토리
     - Scene 단위 별로 분리
+
+- [Keychain에 관한 토론](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/Keychain%EC%97%90-%EA%B4%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
