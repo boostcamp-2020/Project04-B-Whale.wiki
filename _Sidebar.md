@@ -22,6 +22,7 @@
 - [API 문서](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/API-%EB%AC%B8%EC%84%9C)
 - [ER Diagram](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/ER-Diagram)
 - [기술 스택](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [서버 환경변수 가이드](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%84%9C%EB%B2%84-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 ---------------------------------------
 
 ## 🏃‍♂️ 스프린트 회의 / 회고
