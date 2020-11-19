@@ -15,7 +15,8 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /auth/login
+    GET /api/oauth/login/apple
+    GET /api/oauth/login/naver
     ```
 * request
     ```=json
@@ -32,8 +33,8 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /auth/apple
-    GET /auth/naver
+    GET /api/oauth/callback/apple
+    GET /api/oauth/callback/naver
     ```
 * request
     ```=json
@@ -56,7 +57,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /user/me
+    GET /api/user/me
     ```
 * request
     ```=json
@@ -80,7 +81,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /user?username=String
+    GET /api/user?username=String
     ```
 * request
     ```=json
@@ -105,7 +106,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    DELETE /user/me
+    DELETE /api/user/me
     ```
 * request
     ```=json
