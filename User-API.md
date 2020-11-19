@@ -56,7 +56,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /user/{userId}
+    GET /user/me
     ```
 * request
     ```=json
@@ -105,7 +105,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    DELETE /user/{userId}
+    DELETE /user/me
     ```
 * request
     ```=json
