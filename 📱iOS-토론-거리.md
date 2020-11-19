@@ -22,3 +22,5 @@
 #### Coordinator의 start()에서 UIViewController return 하는것이 맞는가?
 
 #### Coordinator에 사용되는 객체 넣어주는 시점
+
+#### openURL 요청을 어디서 할 것인가?
