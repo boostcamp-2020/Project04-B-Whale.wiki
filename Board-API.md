@@ -176,13 +176,13 @@
         "id": Number,
         "creator": {
             "id": Number,
-            "userName": String
+            "name": String
         }
         "title": String,
         "invitedUsers": [
             {
                 "id": Number,
-                "userName": String,
+                "name": String,
                 "profileImageUrl": String
             },
         ],
