@@ -73,15 +73,15 @@ switch type {
 <hr/>
 
 ### Coordinator의 start()에서 UIViewController return 하는것이 맞는가?
-    - 하위 Coordinate 로부터 UIViewController 객체를 반환받고 상위 Coordinate 에서 이를 present or push 하는 것이 
-      더 자연스럽다.
-    - 그렇게 하지 않으면 하위 Coordinate 에서 present or push 해야 하는데 최초 SceneCoordinate 에 present 나 push 
-      할 (사용하지 않는) Root UIViewController or UINavigationController 를 강제로 넣어줘야 하기 때문에
-      다소 부자연스러워진다.
+    - 하위 Coordinate 로부터 UIViewController 객체를 반환받고 상위 Coordinate 에서
+      이를 present or push 하는 것이 더 자연스럽다.
+    - 그렇게 하지 않으면 하위 Coordinate 에서 present or push 해야 하는데 최초 SceneCoordinate 에
+      present 나 push 할 (사용하지 않는) Root UIViewController or UINavigationController 를
+      강제로 넣어줘야 하기 때문에 다소 부자연스러워진다.
 
 <hr/>
 
 ### openURL 요청을 어디서 할 것인가?
-     - openURL 을 하려면 UIApplication.shared.open(url) 을 해줘야 하는데, 이를 사용하려면 UIKit 을 import 해야 함
-       Model 인 Router 에서 UIKit 을 import 하고 있는 것은 부자연스러우므로 이를 Presentation Logic 으로 간주하여
-       Coordinator 에서 처리하게 하기로 결정했다.
+     - openURL 을 하려면 UIApplication.shared.open(url) 을 해줘야 하는데, 이를 사용하려면 UIKit 을
+       import 해야 함 Model 인 Router 에서 UIKit 을 import 하고 있는 것은 부자연스러우므로 이를
+       Presentation Logic 으로 간주하여 Coordinator 에서 처리하게 하기로 결정했다.
