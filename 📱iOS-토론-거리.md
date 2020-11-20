@@ -32,6 +32,26 @@ switch type {
 ```
 </details>
 
+<details>
+
+<summary> 3. 파라미터가 3개 이상일 시 개행하여 작성한다 </summary>
+
+```swift
+init(
+    window: UIWindow?,
+    factory: CoordinatorFactoryable,
+    signinChecker: SigninCheckable
+  ) {
+    self.window = window
+    initCoordinatorFactory = factory
+    self.signinChecker = signinChecker
+  }
+```
+
+</details>
+
+
+
 <hr/>
 
 ### 테스트 가능한 구조 만들기
