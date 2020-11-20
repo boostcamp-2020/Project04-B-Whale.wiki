@@ -27,7 +27,7 @@
 
 ## 🏃‍♂️ 스프린트 회의 / 회고
 - [회의](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
-- [회고]()
+- [회고](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 ---------------------------------------
 
 ## 🏉 데일리 스크럼
