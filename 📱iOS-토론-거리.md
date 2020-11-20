@@ -1,8 +1,9 @@
 ## iOS 토론거리
 
-#### 코딩 컨벤션
+### 코딩 컨벤션
+<details>
+<summary>1. class, struct , protocol, extension 은 선언 후 첫 줄 개행</summary>
 
-#### class, struct , protocol, extension 은 선언 후 첫 줄 개행
 ```swift
 class Example {
 
@@ -23,6 +24,34 @@ switch type {
     print("C 입니다.")
 }
 ```
+
+</details>
+
+<details>
+<summary>2. switch-case 구문의 각 case 사이는 개행</summary>
+
+#### 
+```swift
+switch type {
+  case .A:
+    print("A 입니다.")
+
+  case .B:
+    print("B 입니다.")
+
+  case .C:
+    print("C 입니다.")
+}
+```
+
+</details>
+
+
+
+
+
+
+
 
 #### 테스트 가능한 구조 만들기
     - MVVM-C 아키텍처 패턴 사용
