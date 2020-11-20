@@ -36,7 +36,7 @@
                 "createdAt": Date,
                 "user": {
                     "id": Number,
-                    "userName": String
+                    "name": String
                 }
             },
         ],
