@@ -1,6 +1,8 @@
 ## iOS 토론거리
 
 ### 코딩 컨벤션
+- 기본적으로 [코딩컨벤션 링크](https://github.com/StyleShare/swift-style-guide) 를 참고하되,
+  별도로 정리할 필요가 있다고 생각되면 아래에 기재한다.
 <details>
 <summary>1. class, struct , protocol, extension 은 선언 후 첫 줄 개행</summary>
 
