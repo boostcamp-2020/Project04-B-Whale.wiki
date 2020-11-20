@@ -10,22 +10,9 @@ class Example {
   let exampleNumber: Int
 }
 ```
-
-#### switch-case 구문의 각 case 사이는 개행
-```swift
-switch type {
-  case .A:
-    print("A 입니다.")
-
-  case .B:
-    print("B 입니다.")
-
-  case .C:
-    print("C 입니다.")
-}
-```
-
 </details>
+
+
 
 <details>
 <summary>2. switch-case 구문의 각 case 사이는 개행</summary>
