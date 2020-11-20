@@ -29,6 +29,7 @@
 
 - #### iOS 목표
   - 테스트가 가능한 구조 만들기
+  - Third party Framework 지양하기
 
 <br>
 
