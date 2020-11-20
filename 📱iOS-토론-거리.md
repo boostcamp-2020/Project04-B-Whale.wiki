@@ -68,7 +68,11 @@ switch type {
 
 ### MVVM이 아닌 MVVM-C를 선택한 이유
     - MVVM 에서 ViewModel 은 비즈니스 로직을, View는 presentation 및 presentation logic 을 처리한다.
-    - MVVM-C 를 통해 화면을 전환하는 presentation logic 을 Coordinator 가 처리하게 하여 View 를 가볍게 만들기 위함
+    - MVVM-C 를 통해 화면을 전환하는 presentation logic 을 Coordinator 가 처리하게 하여 View 를 가볍게
+      만들기 위함
+    - 또한 같은 화면으로 전환하고 싶은 곳이 많아지면 해당 Coordinator 를 재사용하여 같은 코드가 여러 클래스에서
+      반복되는 것을 방지할 수 있다.
+    - 또한 전환되는 화면을 변경하고 싶은 경우 코드를 일일이 찾을 필요 없이 해당하는 Coordinator 를 사용하면 된다.
 
 <img src="https://user-images.githubusercontent.com/20080283/99752223-42d66d80-2b27-11eb-842e-650a486f4768.png" width="50%">
 
