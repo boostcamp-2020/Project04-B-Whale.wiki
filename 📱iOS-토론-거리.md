@@ -17,9 +17,9 @@
 <img width="782" alt="스크린샷 2020-11-19 오후 7 21 06" src="https://user-images.githubusercontent.com/20080283/99653559-81731600-2a9c-11eb-8bda-79d9ae1f83e9.png">
 
 
-#### [Keychain에 관한 토론](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/Keychain%EC%97%90-%EA%B4%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
+#### - [Keychain에 관한 토론](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/Keychain%EC%97%90-%EA%B4%80%ED%95%9C-%ED%86%A0%EB%A1%A0)
 
-#### 스토리보드 사용안할 때 xCode 세팅 방법
+#### - [xCode Setting](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/xCode-Setting)
 
 #### MVVM이 아닌 MVVM-C를 선택한 이유
 
