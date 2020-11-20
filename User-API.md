@@ -66,7 +66,7 @@
 * response
     ```=json
     {
-        "userName": String,
+        "name": String,
         "profileImageUrl": String
     }
     ```
@@ -91,7 +91,7 @@
     ```=json
     {
         "id": Number,
-        "userName": String,
+        "name": String,
         "profileImageUrl": String
     }
     ```
