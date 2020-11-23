@@ -111,3 +111,22 @@ init(
      - openURL 을 하려면 UIApplication.shared.open(url) 을 해줘야 하는데, 이를 사용하려면 UIKit 을
        import 해야 함 Model 인 Router 에서 UIKit 을 import 하고 있는 것은 부자연스러우므로 이를
        Presentation Logic 으로 간주하여 Coordinator 에서 처리하게 하기로 결정했다.
+
+<hr/>
+
+### Date 처리하는 방법
+참고링크: [링크](http://monibu1548.github.io/2018/05/13/string-date-convert/)
+
+```swift
+extension Date {
+  
+  func toString() -> String {
+    let dateFormatter = DateFormatter()
+    dateFormatter.dateFormat = "yyyy-MM-dd"
+    
+    return dateFormatter.string(from: self)
+  }
+}
+```
+
+<hr/>
