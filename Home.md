@@ -50,7 +50,7 @@
 | 주차   |     🏃🏻‍♂️ 회의      |  ⌛️ 회고 |
 |----------|:-------------:|:------:|
 | `1주차` | 🏃🏻‍♂️ [회의](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)  | ⌛️ [회고](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%EB%A1%9C%EA%B7%B8-1%EC%B0%A8-%EF%B8%8F%EF%B8%8F)  |
-| `2주차` |    |   | 
+| `2주차` | 🏃🏻‍♂️ [회의](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%83%E2%80%8D%E2%99%82%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98#%EF%B8%8F%EF%B8%8F-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-2%EC%A3%BC%EC%B0%A8---20201127-) |   | 
 | `3주차` |    |   | 
 | `4주차` |   |   | 
 | `5주차` |   |   | 
