@@ -154,3 +154,26 @@
         ]
     }
     ```
+
+## 일별 카드 개수
+* 상태 코드
+    | status code | 설명 |
+    | -------- | -------- |
+    | 200     | 요청 성공  |
+    | 401     | 권한 에러  |
+    | 404     | 카드 존재 X |
+    | 500     | 서버 에러  |
+* url
+    ```=http
+    GET /api/card/count?q=startdate:2020-01-01,enddate:2020-01-31
+    ```
+* request 
+    ```=json
+    none
+    ``` 
+* response
+    ```=json
+    {
+        cardCountList: Number[]
+    }
+    ```
