@@ -63,7 +63,7 @@
 | 주차 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 | -------- | --- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | --- |
 | `1주차` | 15  | 16 | [17](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201117)| [18](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201118) | [19](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201119) | [20](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201120) | 21  | 
-| `2주차` | 22 | 23 | [24](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201124) | 25 | 26 | 27 | 28 | 
+| `2주차` | 22 | 23 | [24](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201124) | [25](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%F0%9F%8F%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201125) | 26 | 27 | 28 | 
 | `3주차` | 29 | 30 | 1 | 2 | 3 | 4 | 5  | 
 | `4주차` | 6 | 7 | 8 | 9 | 10 | 11 | 12  | 
 | `5주차` | 13 | 14 | 15 | 16 | 17 | 18 | 19  | 
