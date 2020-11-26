@@ -36,7 +36,8 @@
                 "createdAt": Date,
                 "user": {
                     "id": Number,
-                    "name": String
+                    "name": String,
+                    "profileImageUrl": String
                 }
             },
         ],
