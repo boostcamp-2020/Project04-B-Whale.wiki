@@ -61,7 +61,9 @@
     ``` 
 * response
     ```=json
-        none
+    {
+        "boardId": Number
+    }
     ```
     
 ## 보드 수정
