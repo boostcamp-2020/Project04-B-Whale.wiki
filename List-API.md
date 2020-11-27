@@ -17,12 +17,11 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    POST /api/list    
+    POST /api/board/{boardId}/list    
     ```
 * request 
     ```=json 
     {
-        "boardId": Number, (required)
         "position": Number, (required)
         "title": String (required)
     }
