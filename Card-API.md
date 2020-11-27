@@ -62,12 +62,11 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    POST /api/card
+    POST /api/list/{listId}/card
     ```
 * request 
     ```=json 
     {
-        "listId": Number, (required)
         "title": String, (required)
         "dueDate": String, (required)
         "content": String (optional)
