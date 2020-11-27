@@ -17,7 +17,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    POST /api/comment
+    POST /api/card/{cardId}/comment
     ```
 * request 
     ```=json 
