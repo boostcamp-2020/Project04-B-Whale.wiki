@@ -29,6 +29,14 @@
         "id": Number,
         "title": String,
         "content": String,
+        "dueDate": String,
+        "members": [
+            {
+                "id": Number,
+                "name": String,
+                "profileImageUrl": String
+            },
+        ]
         "comments" : [
             {
                 "id": Number,
