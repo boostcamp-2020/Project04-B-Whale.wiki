@@ -177,3 +177,26 @@
         cardCountList: Number[]
     }
     ```
+
+## 카드에 멤버 추가/삭제
+* 상태 코드
+    | status code | 설명 |
+    | -------- | -------- |
+    | 200     | 요청 성공  |
+    | 401     | 권한 에러  |
+    | 404     | 카드 존재 X |
+    | 500     | 서버 에러  |
+* url
+    ```=http
+    PUT /api/card/{cardId}/member
+    ```
+* request 
+    ```=json
+    {
+        "userIds": Number[]
+    }
+    ``` 
+* response
+    ```=json
+    none
+    ```
