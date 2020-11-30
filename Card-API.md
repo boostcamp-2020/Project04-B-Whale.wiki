@@ -173,7 +173,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /api/card/count?q=startdate:2020-01-01 enddate:2020-01-31 member:{me or nickname}
+    GET /api/card/count?q=startdate:2020-01-01 enddate:2020-01-31 member:{me or userId}
     ```
 * request 
     ```=json
