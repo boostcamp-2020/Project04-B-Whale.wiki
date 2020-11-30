@@ -135,7 +135,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /api/card?q=date:2020-01-01 
+    GET /api/card?q=date:{2020-01-01} member:{me or nickname}
     ```
 * request 
     ```=json
@@ -165,7 +165,7 @@
     | 500     | 서버 에러  |
 * url
     ```=http
-    GET /api/card/count?q=startdate:2020-01-01,enddate:2020-01-31
+    GET /api/card/count?q=startdate:2020-01-01 enddate:2020-01-31 member:{me or nickname}
     ```
 * request 
     ```=json
