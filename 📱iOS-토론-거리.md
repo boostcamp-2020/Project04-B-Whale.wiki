@@ -34,7 +34,7 @@ switch type {
 
 <details>
 
-<summary> 3. 파라미터가 3개 이상일 시 개행하여 작성한다 </summary>
+<summary>3. 파라미터가 3개 이상일 시 개행하여 작성한다 </summary>
 
 ```swift
 init(
@@ -50,6 +50,7 @@ init(
 
 </details>
 
+4. CollectionView 사용시 FlowLayout 은 lazy var 블럭 내부 (IBOutlet 일시 didSet) 에 선언한다.
 
 
 <hr/>
