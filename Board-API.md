@@ -183,6 +183,7 @@
             "name": String
         }
         "title": String,
+        "color": String,
         "invitedUsers": [
             {
                 "id": Number,
