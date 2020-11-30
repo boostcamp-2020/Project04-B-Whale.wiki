@@ -131,3 +131,21 @@ extension Date {
 ```
 
 <hr/>
+
+<hr/>
+
+### Touch Responder Chain 과 별도로 특정 View 가 터치이벤트를 받게 하는 방법
+
+- UITapGestureRecognizer 
+[참고링크](https://baked-corn.tistory.com/130)
+
+- 특정 영역의 터치에 대해서는 UITapGestureRecognizer 의 이벤트를 못 받게 하는 방법
+
+```swift
+
+func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+    return touch.view?.isDescendant(of: commentView) == true ? false : true
+}
+```
+
+<hr/>
