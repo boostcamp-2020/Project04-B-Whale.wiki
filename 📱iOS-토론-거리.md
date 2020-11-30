@@ -132,8 +132,6 @@ extension Date {
 
 <hr/>
 
-<hr/>
-
 ### Touch Responder Chain 과 별도로 특정 View 가 터치이벤트를 받게 하는 방법
 
 - UITapGestureRecognizer 
