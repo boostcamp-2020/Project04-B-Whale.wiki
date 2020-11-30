@@ -29,13 +29,15 @@
         "myBoards": [
             {
                 "id": Number,
-                "title": String
+                "title": String,
+                "color": String
             },
         ],
         "invitedBoards": [
             {
                 "id": Number,
-                "title": String
+                "title": String,
+                "color": String
             },
         ]
     }
@@ -56,7 +58,8 @@
 * request
     ```=json
     {
-        "title": String (required)
+        "title": String (required),
+        "color": String (required)
     }
     ``` 
 * response
