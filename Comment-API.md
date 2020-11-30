@@ -22,7 +22,6 @@
 * request 
     ```=json 
     {
-        "cardId": Number, (required)
         "content": String (required)
     }
     ``` 
