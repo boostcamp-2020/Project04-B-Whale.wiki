@@ -181,10 +181,10 @@
     ``` 
 * response
     ```=json
-    {
+    "cardCounts" : [{
         "dueDate": String, (ex. '2020-01-01'),
         "count": Number
-    }
+    }]
     ```
 
 ## 카드에 멤버 추가/삭제
