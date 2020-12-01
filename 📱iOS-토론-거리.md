@@ -147,3 +147,25 @@ func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer, shouldReceive t
 ```
 
 <hr/>
+
+### CollectionView가 StackView의 ArrangedSubview로 추가되어 ContentSize가 잡히지 않는 경우 해결하는 방법
+
+- UICollectionView를 SubClassing 하여 아래의 변수를 override 하기
+  ```swift
+  override var contentSize:CGSize {
+    didSet {
+      invalidateIntrinsicContentSize()
+    }
+  }
+  
+  override var intrinsicContentSize: CGSize {
+    layoutIfNeeded()
+    return CGSize(width: UIView.noIntrinsicMetric, height: contentSize.height)
+  }
+  ```
+  - 해당 collection view는 autolayout을 잡지 않았다.
+  - Apple 공식 문서에 나오는 `intrinsicContentSize`를 찾아보면 다음과 같이 설명한다.
+    - custom view는 일반적으로 레이아웃 시스템이 인식하지 못하는 content를 표시한다. 이 속성을 설정하면 custom view가 레이아웃 시스템에 content를 기준으로 원하는 크기를 전달할 수 있다. 예를 들어, 변경된 height에 따라 변경된 width를 배치 시스템에 동적으로 전달할 수 있는 방법이 없기 때문에 이 본질적인 크기는 컨텐츠 프레임과 독립적이어야 한다. custom view에 지정된 dimension에 대한 고유한 크기가 없는 경우 해당 dimension에 대해 `noIntrinsicMetric`을 사용할 수 있다.
+  - Apple 공식 문서에 나오는 `invalidateIntrinsicContentSize()` 를 찾아보면 다음과 같이 설명한다.
+    - custom view의 intrinsicContentSize를 무효화하는 변경사항이 있을 경우 이 Method를 호출해야한다. 이를 통해 constraint가 변경되는 layout에 대해 새로운 `intrinsicContentSize`를 허용하게 한다.
+  - Apple 공식문서를 기반으로 위의 코드를 해석해보면, contentSize가 변할 경우 `invalidateIntrinsicContentSize()`를 통해 intrinsicContentSize property에 맞게 view를 갱신할 수 있도록 구현하는 방식이다.
