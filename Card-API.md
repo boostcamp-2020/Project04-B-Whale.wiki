@@ -182,7 +182,8 @@
 * response
     ```=json
     {
-        cardCountList: Number[]
+        "dueDate": String, (ex. '2020-01-01'),
+        "count": Number
     }
     ```
 
