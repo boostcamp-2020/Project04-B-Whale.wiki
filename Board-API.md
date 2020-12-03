@@ -180,7 +180,8 @@
         "id": Number,
         "creator": {
             "id": Number,
-            "name": String
+            "name": String,
+            "profileImageUrl": String
         }
         "title": String,
         "color": String,
