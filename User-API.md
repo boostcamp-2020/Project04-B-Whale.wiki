@@ -66,6 +66,7 @@
 * response
     ```=json
     {
+        "id": Number,
         "name": String,
         "profileImageUrl": String
     }
