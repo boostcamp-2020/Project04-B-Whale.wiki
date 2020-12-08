@@ -30,6 +30,14 @@
         "title": String,
         "content": String,
         "dueDate": String,
+        "list": {
+            "id": Number,
+            "title": String,
+        },
+        "board": {
+            "id": Number,
+            "title": String
+        },
         "members": [
             {
                 "id": Number,
@@ -49,14 +57,6 @@
                 }
             },
         ],
-        "board": {
-            "id": Number,
-            "title": String
-        },
-        "list": {
-            "id": Number,
-            "title": String,
-        }
     }
     ```
 
