@@ -22,7 +22,6 @@
 * request 
     ```=json 
     {
-        "position": Number, (required)
         "title": String (required)
     }
     ``` 
