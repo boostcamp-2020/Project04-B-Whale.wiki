@@ -77,7 +77,6 @@
     {
         "title": String, (required)
         "dueDate": String, (required)
-        "position": Number, (required)
         "content": String (optional)
     }
     ``` 
