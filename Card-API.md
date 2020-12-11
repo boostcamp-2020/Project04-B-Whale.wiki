@@ -83,7 +83,7 @@
 * response
     ```=json
     {
-        "id": Number,
+        "cardId": Number,
         "title": String, 
         "dueDate": String, 
         "content": String 
