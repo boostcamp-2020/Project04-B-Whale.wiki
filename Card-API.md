@@ -85,8 +85,9 @@
     {
         "cardId": Number,
         "title": String, 
+        "position": Number,
         "dueDate": String, 
-        "content": String 
+        "content": String,
     }
     ```
 
