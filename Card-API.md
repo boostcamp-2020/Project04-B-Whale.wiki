@@ -82,7 +82,12 @@
     ``` 
 * response
     ```=json
-    none
+    {
+        "id": Number,
+        "title": String, 
+        "dueDate": String, 
+        "content": String 
+    }
     ```
 
 ## 카드 수정
