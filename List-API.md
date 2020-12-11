@@ -28,7 +28,7 @@
 * response
     ```=json
     {
-        "listId": Number,
+        "id": Number,
         "title": String,
         "position": Number
     }
