@@ -65,7 +65,7 @@
 * response
     ```=json
     {
-        "boardId": Number
+        "id": Number
     }
     ```
     
