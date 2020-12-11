@@ -27,7 +27,11 @@
     ``` 
 * response
     ```=json
-    none
+    {
+        "listId": Number,
+        "title": String,
+        "position": Number
+    }
     ```
     
 
