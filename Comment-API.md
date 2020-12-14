@@ -28,13 +28,22 @@
     ``` 
 * response
     ```=json
+    {
+        "id": Number
+        "content": String
+        "user": {
+            "id": Number
+            "name": String
+            "profileImageUrl": String
+        }
+    }
     ```
 
 ## 댓글 수정
 * 상태 코드
     | status code | 설명 |
     | -------- | -------- |
-    | 204     | 요청 성공  |
+    | 200     | 요청 성공  |
     | 401     | JWT X  |
     | 403     | 댓글 주인이 아님  |
     | 404     | 댓글 존재 X |
@@ -51,7 +60,15 @@
     ``` 
 * response
     ```=json
-    none
+    {
+        "id": Number
+        "content": String
+        "user": {
+            "id": Number
+            "name": String
+            "profileImageUrl": String
+        }
+    }
     ```
 ## 댓글 삭제
 * 상태 코드
