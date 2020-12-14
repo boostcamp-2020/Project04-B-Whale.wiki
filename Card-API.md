@@ -49,7 +49,7 @@
             {
                 "id": Number,
                 "content": String,
-                "createdAt": Date,
+                "createdAt": String,
                 "user": {
                     "id": Number,
                     "name": String,
@@ -112,7 +112,7 @@
         "title": String (optional),
         "content": String (optional),
         "position": String (optional),
-        "dueDate": Date (optional)
+        "dueDate": String (optional)
     }
     ``` 
 * response
@@ -165,7 +165,7 @@
             {
                 "id": Number,
                 "title": String,
-                "dueDate": Date,
+                "dueDate": String,
                 "commentCount": Number
             }
         ]
