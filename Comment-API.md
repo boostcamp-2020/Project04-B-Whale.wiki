@@ -29,12 +29,13 @@
 * response
     ```=json
     {
-        "id": Number
-        "content": String
+        "id": Number,
+        "content": String,
+        "createdAt": String,
         "user": {
-            "id": Number
-            "name": String
-            "profileImageUrl": String
+            "id": Number,
+            "name": String,
+            "profileImageUrl": String,
         }
     }
     ```
@@ -63,6 +64,7 @@
     {
         "id": Number
         "content": String
+        "createdAt": String,
         "user": {
             "id": Number
             "name": String
