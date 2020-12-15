@@ -30,6 +30,7 @@
         "title": String,
         "content": String,
         "dueDate": String,
+        "position": String,
         "list": {
             "id": Number,
             "title": String,
