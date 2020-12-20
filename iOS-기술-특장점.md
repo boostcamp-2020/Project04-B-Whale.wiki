@@ -44,7 +44,7 @@
 
 - NSCache - Local Disk 캐싱을 통해 효율적인 데이터 사용
 
-![](https://i.imgur.com/rkxofmA.png)
+<img src="https://i.imgur.com/rkxofmA.png" width="50%">
 
 <br>
 <br>
