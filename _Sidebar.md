@@ -28,7 +28,7 @@
 - [기술 스택](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [서버 환경변수 가이드](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/%EC%84%9C%EB%B2%84-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 ---------------------------------------
-## 💎기술 특장점
+## 💎 기술 특장점
 - [WEB](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/WEB-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 - [iOS](https://github.com/boostcamp-2020/Project04-B-Whale/wiki/iOS-%EA%B8%B0%EC%88%A0-%ED%8A%B9%EC%9E%A5%EC%A0%90)
 ---------------------------------------
